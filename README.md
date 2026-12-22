@@ -105,7 +105,7 @@ helpdesk-api/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/EmmanuelDania-Dev/helpdesk-api.git
+git clone https://github.com/dania-emmanuel/helpdesk-api.git
 ```
 
 ### 2. Navigate to the project root
@@ -373,7 +373,7 @@ https://drive.google.com/file/d/1k-ce1Q749y3xDVBsVyn2ixX1Ycyq_89e/view?usp=shari
 
 **Emmanuel Dania**
 
-- GitHub: [EmmanuelDania-Dev](https://github.com/EmmanuelDania-Dev)
+- GitHub: [dania-emmanuel](https://github.com/dania-emmanuel)
 
 ---
 
